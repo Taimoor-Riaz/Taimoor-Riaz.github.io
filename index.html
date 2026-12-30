@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Unbounded:wght@700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=20261101b" />
+  <link rel="stylesheet" href="style.css?v=20261230" />
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -27,6 +27,7 @@
         <ul class="nav__links" id="nav-links">
           <li><a href="#services">Services</a></li>
           <li><a href="#work">Work</a></li>
+          <li><a href="#characters">3D characters</a></li>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#experience">Experience</a></li>
           <li><a class="btn btn--gold btn--small" href="#contact">Hire me</a></li>
@@ -283,6 +284,65 @@
       </div>
     </section>
 
+    <section class="section" id="characters">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <h2>3D characters</h2>
+            <p class="section__intro">I now make game-ready characters alongside my game development work. This one has two complete outfits on the same head and rig, and it runs in Unreal Engine.</p>
+          </div>
+        </div>
+
+        <div class="projects">
+          <article class="project">
+            <div class="art art--char"><img src="images/characters/knight-suit.jpg" width="1400" height="986" alt="White and gold knight suit with a hooded cape, front and back view" loading="lazy" /></div>
+            <div class="project__body">
+              <div class="project__meta"><span class="badge">Outfit one</span><span>Knight suit and cape</span></div>
+              <h3>White knight</h3>
+              <p>Quilted armour with raised gold trim, a glowing chest emblem and a full-length cape. The gold lines, rivets and buckles are real geometry, so they catch the light in game.</p>
+              <ul class="chips"><li>Blender</li><li>All-quad mesh</li><li>PBR textures</li><li>Cape built for cloth</li></ul>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="art art--char"><img src="images/characters/streetwear.jpg" width="1400" height="969" alt="The same character in a grey hoodie, joggers and white high-top sneakers, front and back view" loading="lazy" /></div>
+            <div class="project__body">
+              <div class="project__meta"><span class="badge">Outfit two</span><span>Everyday clothes</span></div>
+              <h3>Streetwear</h3>
+              <p>A hoodie, joggers and high-top sneakers with modelled folds, seams and laces. The logo sits on its own texture layer, so it can be swapped without repainting the clothes.</p>
+              <ul class="chips"><li>Blender</li><li>All-quad mesh</li><li>PBR textures</li><li>Swappable logo</li></ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="making">
+          <div class="viewport">
+            <div class="viewport__frame">
+              <video class="clip" src="images/characters/inside-blender.mp4" poster="images/characters/inside-blender.jpg" width="1280" height="720" muted loop playsinline preload="none" aria-label="The knight turning around in Blender as a mesh, with flat colour, with full textures and rendered"></video>
+            </div>
+            <div class="viewport__hud"><span><b>Inside Blender</b></span><span>Mesh, colour, texture, render</span></div>
+          </div>
+          <div class="making__text">
+            <h3>Ready to drop into a game</h3>
+            <ul class="ticks">
+              <li>One 66-bone rig drives the head and both outfits</li>
+              <li>Every piece of clothing switches on or off</li>
+              <li>Three levels of detail on each mesh</li>
+              <li>Strand hair with three beard styles</li>
+              <li>Set up and tested in Unreal Engine 5</li>
+            </ul>
+            <a class="btn btn--gold" href="mailto:mughaltaimoor298@gmail.com?subject=3D%20character%20enquiry">Ask about a character</a>
+          </div>
+        </div>
+
+        <ul class="shots">
+          <li><img src="images/characters/clean-mesh.jpg" width="1000" height="891" alt="Knight suit with its wireframe visible" loading="lazy" /><span>Clean, even mesh</span></li>
+          <li><img src="images/characters/hair-and-face.jpg" width="1000" height="857" alt="Close-up of the face, short waved hair and full beard" loading="lazy" /><span>Hair and face</span></li>
+          <li><img src="images/characters/in-unreal-engine.jpg" width="1200" height="900" alt="Both outfits standing side by side in Unreal Engine" loading="lazy" /><span>Both outfits in Unreal Engine</span></li>
+        </ul>
+      </div>
+    </section>
+
     <section class="section" id="skills">
       <div class="wrap">
         <div class="section__head"><div><h2>Skills and tools</h2><p class="section__intro">The technology I use day to day across game, network and server code.</p></div></div>
@@ -400,6 +460,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=20261101b"></script>
+  <script src="script.js?v=20261230"></script>
 </body>
 </html>

@@ -63,6 +63,23 @@
     });
   }
 
+  // Character clip: play only while it is on screen
+  var clip = document.querySelector('.clip');
+  if (clip) {
+    var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (calm || !('IntersectionObserver' in window)) {
+      clip.controls = true;
+    } else {
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) { clip.pause(); return; }
+          var started = clip.play();
+          if (started) started.catch(function () { clip.controls = true; });
+        });
+      }, { threshold: 0.25 }).observe(clip);
+    }
+  }
+
   // Footer year
   var year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
